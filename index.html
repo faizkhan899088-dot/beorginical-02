@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Himalayan Shilajit - Premium Quality Natural Resin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary-color: #2a5c42;
+            --secondary-color: #d4a574;
+            --light-color: #f8f5f0;
+            --dark-color: #1a3c2d;
+            --text-color: #333;
+            --text-light: #777;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            color: var(--text-color);
+            background-color: var(--light-color);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--dark-color);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            color: #333;
+        }
+
+        .btn-secondary:hover {
+            background-color: #c6955c;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--dark-color);
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .top-bar {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 8px 0;
+            font-size: 0.9rem;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar-contact span {
+            margin-right: 20px;
+        }
+
+        .top-bar-contact i {
+            margin-right: 5px;
+            color: var(--secondary-color);
+        }
+
+        .social-icons a {
+            margin-left: 12px;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            color: var(--secondary-color);
+        }
+
+        .main-header {
+            padding: 20px 0;
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        .logo i {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+
+        .search-cart {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-box {
+            position: relative;
+            margin-right: 20px;
+        }
+
+        .search-box input {
+            padding: 10px 15px;
+            width: 250px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        .search-box button {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--text-light);
+            cursor: pointer;
+        }
+
+        .cart-icon {
+            position: relative;
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--secondary-color);
+            color: white;
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        nav {
+            background-color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav-links li {
+            position: relative;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 15px 20px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            background-color: var(--dark-color);
+        }
+
+        .nav-links a.active {
+            background-color: var(--secondary-color);
+            color: var(--dark-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* Products Section */
+        .products-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+
+        .products-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: none;
+            border: 1px solid #ddd;
+            padding: 8px 20px;
+            margin: 0 5px 10px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-img {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-category {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .product-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+
+        .product-price {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .current-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: var(--text-light);
+        }
+
+        .rating {
+            color: #ffc107;
+            margin-bottom: 15px;
+        }
+
+        .product-desc {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 60px 0;
+            background-color: #f9f7f2;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background-color: var(--secondary-color);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+            padding-left: 5px;
+        }
+
+        .footer-contact li {
+            display: flex;
+            margin-bottom: 15px;
+        }
+
+        .footer-contact i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+            margin-top: 5px;
+        }
+
+        .newsletter-form input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Product Page Styles (Hidden by default) */
+        .product-page {
+            display: none;
+            padding: 60px 0;
+        }
+
+        .product-detail {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .product-gallery {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-product-image {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .main-product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-thumbnails {
+            display: flex;
+            gap: 10px;
+        }
+
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            border-radius: 4px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .thumbnail.active {
+            border-color: var(--primary-color);
+        }
+
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-content h1 {
+            font-size: 2.2rem;
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+
+        .product-meta {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .product-rating {
+            color: #ffc107;
+            margin-right: 15px;
+        }
+
+        .product-sku {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .product-price-large {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .current-price-large {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-right: 15px;
+        }
+
+        .original-price-large {
+            font-size: 1.4rem;
+            text-decoration: line-through;
+            color: var(--text-light);
+        }
+
+        .product-description {
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .product-features {
+            margin-bottom: 30px;
+        }
+
+        .product-features ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        .product-features li {
+            margin-bottom: 8px;
+        }
+
+        .product-options {
+            margin-bottom: 30px;
+        }
+
+        .option-group {
+            margin-bottom: 20px;
+        }
+
+        .option-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .option-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .option-btn {
+            padding: 8px 20px;
+            border: 1px solid #ddd;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .option-btn:hover, .option-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .quantity-selector label {
+            margin-right: 15px;
+            font-weight: 600;
+        }
+
+        .qty-btn {
+            width: 40px;
+            height: 40px;
+            background-color: #f1f1f1;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+        .qty-input {
+            width: 60px;
+            height: 40px;
+            text-align: center;
+            border: 1px solid #ddd;
+            font-size: 1rem;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .back-to-products {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .back-to-products i {
+            margin-right: 8px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .product-detail {
+                grid-template-columns: 1fr;
+            }
+            
+            .search-box input {
+                width: 200px;
+            }
+            
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--primary-color);
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                width: 100%;
+            }
+            
+            .search-box input {
+                width: 180px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .top-bar .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .top-bar-contact {
+                margin-bottom: 10px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .action-buttons {
+                flex-direction: column;
+            }
+            
+            .action-buttons .btn {
+                width: 100%;
+            }
+            
+            .search-box {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-bar-contact">
+                    <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+                    <span><i class="fas fa-envelope"></i> info@himalayanshilajit.com</span>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-mountain"></i>
+                    <h1>Himalayan<span>Shilajit</span></h1>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="search-cart">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search products...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav>
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">About Shilajit</a></li>
+                    <li><a href="#">Benefits</a></li>
+                    <li><a href="#">How to Use</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Homepage Content -->
+        <section class="homepage">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Pure Himalayan Shilajit</h2>
+                    <p>100% Natural & Authentic Resin Directly Sourced from the Himalayas. Experience the Ancient Ayurvedic Remedy for Vitality, Energy, and Overall Well-being.</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </section>
+
+            <!-- Products Section -->
+            <section class="products-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Our Premium Products</h2>
+                        <p>Choose from our range of authentic Shilajit products</p>
+                    </div>
+                    
+                    <div class="products-filter">
+                        <button class="filter-btn active">All Products</button>
+                        <button class="filter-btn">Shilajit Resin</button>
+                        <button class="filter-btn">Shilajit Capsules</button>
+                        <button class="filter-btn">Shilajit Powder</button>
+                        <button class="filter-btn">Shilajit Combo</button>
+                    </div>
+                    
+                    <div class="products-grid">
+                        <!-- Product 1 -->
+                        <div class="product-card" data-product="1">
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Pure Shilajit Resin">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-category">Shilajit Resin</div>
+                                <h3 class="product-title">Pure Himalayan Shilajit Resin</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">₹1,499</span>
+                                    <span class="original-price">₹2,499</span>
+                                </div>
+                                <p class="product-desc">100% pure and authentic Shilajit resin sourced directly from the Himalayas. Rich in fulvic acid and 85+ minerals.</p>
+                                <div class="product-actions">
+                                    <a href="#" class="btn view-details-btn">View Details</a>
+                                    <a href="#" class="btn btn-secondary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 2 -->
+                        <div class="product-card" data-product="2">
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Shilajit Capsules">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-category">Shilajit Capsules</div>
+                                <h3 class="product-title">Shilajit Capsules (60 Caps)</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>(4.0)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">₹999</span>
+                                    <span class="original-price">₹1,499</span>
+                                </div>
+                                <p class="product-desc">Convenient Shilajit in capsule form. Each capsule contains 500mg pure Shilajit extract. Easy to consume daily.</p>
+                                <div class="product-actions">
+                                    <a href="#" class="btn view-details-btn">View Details</a>
+                                    <a href="#" class="btn btn-secondary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 3 -->
+                        <div class="product-card" data-product="3">
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1629198720836-0f7d2d6e7652?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Shilajit Powder">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-category">Shilajit Powder</div>
+                                <h3 class="product-title">Premium Shilajit Powder (100g)</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(5.0)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">₹899</span>
+                                    <span class="original-price">₹1,299</span>
+                                </div>
+                                <p class="product-desc">Finely ground Shilajit powder, easy to mix with water, milk or smoothies. Contains no additives or fillers.</p>
+                                <div class="product-actions">
+                                    <a href="#" class="btn view-details-btn">View Details</a>
+                                    <a href="#" class="btn btn-secondary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 4 -->
+                        <div class="product-card" data-product="4">
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1594032197601-4d0b2166d4c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Shilajit Combo">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-category">Shilajit Combo</div>
+                                <h3 class="product-title">Ultimate Wellness Combo Pack</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">₹2,999</span>
+                                    <span class="original-price">₹4,499</span>
+                                </div>
+                                <p class="product-desc">Complete Shilajit kit includes resin, capsules, powder and a wooden spoon. Perfect for first-time users.</p>
+                                <div class="product-actions">
+                                    <a href="#" class="btn view-details-btn">View Details</a>
+                                    <a href="#" class="btn btn-secondary">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Why Choose Our Shilajit?</h2>
+                        <p>Authentic, Pure, and Effective - The Himalayan Difference</p>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                            <h3>100% Himalayan Sourced</h3>
+                            <p>Directly sourced from high-altitude Himalayan mountains, ensuring maximum potency and purity.</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h3>Lab Tested</h3>
+                            <p>Every batch is tested in certified labs for heavy metals, purity, and mineral content.</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>100% Natural</h3>
+                            <p>No additives, fillers, or preservatives. Just pure, unadulterated Shilajit as nature intended.</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h3>Free Shipping</h3>
+                            <p>Free delivery across India on orders above ₹999. International shipping available.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+        
+        <!-- Product Page (Hidden by default) -->
+        <section class="product-page">
+            <div class="container">
+                <a href="#" class="back-to-products"><i class="fas fa-arrow-left"></i> Back to Products</a>
+                
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="main-product-image">
+                            <img id="main-product-img" src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Pure Shilajit Resin">
+                        </div>
+                        
+                        <div class="product-thumbnails">
+                            <div class="thumbnail active" data-img="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80">
+                                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Shilajit Resin">
+                            </div>
+                            <div class="thumbnail" data-img="https://images.unsplash.com/photo-1629198720836-0f7d2d6e7652?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80">
+                                <img src="https://images.unsplash.com/photo-1629198720836-0f7d2d6e7652?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Shilajit Close-up">
+                            </div>
+                            <div class="thumbnail" data-img="https://images.unsplash.com/photo-1594032197601-4d0b2166d4c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80">
+                                <img src="https://images.unsplash.com/photo-1594032197601-4d0b2166d4c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Shilajit Packaging">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content">
+                        <h1 id="product-title">Pure Himalayan Shilajit Resin</h1>
+                        
+                        <div class="product-meta">
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.5 (128 Reviews)</span>
+                            </div>
+                            <div class="product-sku">
+                                SKU: SH-1001
+                            </div>
+                        </div>
+                        
+                        <div class="product-price-large">
+                            <span class="current-price-large" id="product-price">₹1,499</span>
+                            <span class="original-price-large">₹2,499</span>
+                            <span style="margin-left: 15px; color: #e74c3c; font-weight: 600;">40% OFF</span>
+                        </div>
+                        
+                        <div class="product-description">
+                            <p>Our Pure Himalayan Shilajit Resin is 100% authentic, sourced directly from the high-altitude rocks of the Himalayas. This ancient Ayurvedic substance is known as the "Destroyer of Weakness" and is rich in fulvic acid and over 85 minerals in ionic form.</p>
+                            <p>Shilajit resin is the purest form of Shilajit, minimally processed to retain all its natural benefits. It's known to boost energy, enhance physical performance, support cognitive function, and promote overall vitality.</p>
+                        </div>
+                        
+                        <div class="product-features">
+                            <h3>Key Benefits:</h3>
+                            <ul>
+                                <li>Boosts energy levels and reduces fatigue</li>
+                                <li>Supports cognitive function and memory</li>
+                                <li>Enhances physical performance and stamina</li>
+                                <li>Rich source of fulvic acid and 85+ minerals</li>
+                                <li>Supports immune system function</li>
+                                <li>Promotes healthy aging and cellular regeneration</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-options">
+                            <div class="option-group">
+                                <label>Size:</label>
+                                <div class="option-buttons">
+                                    <button class="option-btn active">20g</button>
+                                    <button class="option-btn">50g</button>
+                                    <button class="option-btn">100g</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="quantity-selector">
+                            <label>Quantity:</label>
+                            <button class="qty-btn minus">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        
+                        <div class="action-buttons">
+                            <button class="btn" id="add-to-cart-btn">Add to Cart</button>
+                            <button class="btn btn-secondary">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Himalayan Shilajit</h3>
+                    <p>Providing 100% authentic and pure Himalayan Shilajit directly from the mountains to your doorstep. Experience the ancient Ayurvedic remedy for modern wellness.</p>
+                    <div class="social-icons" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">About Shilajit</a></li>
+                        <li><a href="#">Benefits</a></li>
+                        <li><a href="#">How to Use</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>Himalayan Wellness Pvt. Ltd.<br>Dehradun, Uttarakhand 248001</div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <div>+91 98765 43210</div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>info@himalayanshilajit.com</div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for updates on new products and wellness tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Himalayan Shilajit. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> for wellness enthusiasts</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        
+        // Product filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+        
+        // Product card click to show product page
+        const productCards = document.querySelectorAll('.product-card');
+        const viewDetailsBtns = document.querySelectorAll('.view-details-btn');
+        const homepage = document.querySelector('.homepage');
+        const productPage = document.querySelector('.product-page');
+        const backToProducts = document.querySelector('.back-to-products');
+        
+        // Function to show product page with product details
+        function showProductPage(productId) {
+            // Hide homepage, show product page
+            homepage.style.display = 'none';
+            productPage.style.display = 'block';
+            
+            // Update product details based on productId
+            const productTitle = document.getElementById('product-title');
+            const productPrice = document.getElementById('product-price');
+            const mainProductImg = document.getElementById('main-product-img');
+            
+            if (productId === '1') {
+                productTitle.textContent = 'Pure Himalayan Shilajit Resin';
+                productPrice.textContent = '₹1,499';
+                mainProductImg.src = 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80';
+            } else if (productId === '2') {
+                productTitle.textContent = 'Shilajit Capsules (60 Caps)';
+                productPrice.textContent = '₹999';
+                mainProductImg.src = 'https://images.unsplash.com/photo-1552902865-b72c031ac5ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80';
+            } else if (productId === '3') {
+                productTitle.textContent = 'Premium Shilajit Powder (100g)';
+                productPrice.textContent = '₹899';
+                mainProductImg.src = 'https://images.unsplash.com/photo-1629198720836-0f7d2d6e7652?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80';
+            } else if (productId === '4') {
+                productTitle.textContent = 'Ultimate Wellness Combo Pack';
+                productPrice.textContent = '₹2,999';
+                mainProductImg.src = 'https://images.unsplash.com/photo-1594032197601-4d0b2166d4c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80';
+            }
+            
+            // Scroll to top of page
+            window.scrollTo(0, 0);
+        }
+        
+        // Add event listeners to product cards and view details buttons
+        productCards.forEach(card => {
+            card.addEventListener('click', function(e) {
+                // Don't trigger if clicking on buttons (they have their own handlers)
+                if (!e.target.classList.contains('btn')) {
+                    const productId = this.getAttribute('data-product');
+                    showProductPage(productId);
+                }
+            });
+        });
+        
+        viewDetailsBtns.forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation(); // Prevent triggering the card click event
+                const productCard = this.closest('.product-card');
+                const productId = productCard.getAttribute('data-product');
+                showProductPage(productId);
+            });
+        });
+        
+        // Back to products button
+        backToProducts.addEventListener('click', function(e) {
+            e.preventDefault();
+            homepage.style.display = 'block';
+            productPage.style.display = 'none';
+            window.scrollTo(0, 0);
+        });
+        
+        // Product thumbnail selection
+        const thumbnails = document.querySelectorAll('.thumbnail');
+        thumbnails.forEach(thumb => {
+            thumb.addEventListener('click', function() {
+                // Remove active class from all thumbnails
+                thumbnails.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked thumbnail
+                this.classList.add('active');
+                // Update main product image
+                const imgSrc = this.getAttribute('data-img');
+                document.getElementById('main-product-img').src = imgSrc;
+            });
+        });
+        
+        // Quantity selector
+        const minusBtn = document.querySelector('.minus');
+        const plusBtn = document.querySelector('.plus');
+        const qtyInput = document.querySelector('.qty-input');
+        
+        minusBtn.addEventListener('click', function() {
+            let currentVal = parseInt(qtyInput.value);
+            if (currentVal > 1) {
+                qtyInput.value = currentVal - 1;
+            }
+        });
+        
+        plusBtn.addEventListener('click', function() {
+            let currentVal = parseInt(qtyInput.value);
+            if (currentVal < 10) {
+                qtyInput.value = currentVal + 1;
+            }
+        });
+        
+        // Option buttons
+        const optionBtns = document.querySelectorAll('.option-btn');
+        optionBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons in the same group
+                const parent = this.parentElement;
+                const siblings = parent.querySelectorAll('.option-btn');
+                siblings.forEach(s => s.classList.remove('active'));
+                
+                // Add active class to clicked button
+                this.classList.add('active');
+            });
+        });
+        
+        // Add to cart button
+        document.getElementById('add-to-cart-btn').addEventListener('click', function() {
+            const productTitle = document.getElementById('product-title').textContent;
+            const productPrice = document.getElementById('product-price').textContent;
+            const quantity = document.querySelector('.qty-input').value;
+            
+            // Update cart count
+            const cartCount = document.querySelector('.cart-count');
+            let currentCount = parseInt(cartCount.textContent);
+            cartCount.textContent = currentCount + parseInt(quantity);
+            
+            // Show success message
+            alert(`${quantity}x ${productTitle} added to cart!\nTotal: ${productPrice} x ${quantity}`);
+        });
+    </script>
+</body>
+</html>
